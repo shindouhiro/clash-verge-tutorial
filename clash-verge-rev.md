@@ -1,7 +1,6 @@
 ---
 theme: default
 layout: cover
-background: https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop
 class: text-center
 ---
 
@@ -275,42 +274,4 @@ layout: default
   </div>
 </div>
 
-<style>
-/* 全局允许垂直滚动，适配过长内容 */
-.slidev-layout {
-  overflow-y: auto !important;
-}
 
-/* 沉浸式全局背景：深邃蓝紫渐变，提升整体和谐度与高级感 */
-.slidev-layout.default {
-  background: radial-gradient(circle at top left, #1e1b4b 0%, #0f172a 60%, #020617 100%) !important;
-  color: #e2e8f0;
-}
-
-/* 封面增加深色渐变蒙版，压暗背景图以突出高亮标题 */
-.slidev-layout.cover::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(2,6,23,0.85) 0%, rgba(30,27,75,0.7) 100%);
-  z-index: 1;
-  pointer-events: none;
-}
-
-/* 美化全局 Webkit 滚动条，与科技感 UI 匹配 */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-::-webkit-scrollbar-track {
-  background: rgba(15, 23, 42, 0.5);
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb {
-  background: rgba(59, 130, 246, 0.4);
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(59, 130, 246, 0.8);
-}
-</style>
