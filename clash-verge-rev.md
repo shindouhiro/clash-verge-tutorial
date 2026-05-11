@@ -167,7 +167,7 @@ layout: default
   </div>
   <div class="relative group">
     <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-cyan-600 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
-    <img src="/images/step1.png" class="relative rounded-xl shadow-2xl border border-gray-700/50 object-cover w-full" />
+    <img src="./images/step1.png" class="relative rounded-xl shadow-2xl border border-gray-700/50 object-cover w-full" />
   </div>
 </div>
 
@@ -188,7 +188,7 @@ layout: default
   </div>
   <div class="relative group">
     <div class="absolute -inset-1 bg-gradient-to-r from-purple-600 to-pink-600 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
-    <img src="/images/step2.png" class="relative rounded-xl shadow-2xl border border-gray-700/50 object-cover w-full" />
+    <img src="./images/step2.png" class="relative rounded-xl shadow-2xl border border-gray-700/50 object-cover w-full" />
   </div>
 </div>
 
@@ -209,7 +209,7 @@ layout: default
   </div>
   <div class="relative group">
     <div class="absolute -inset-1 bg-gradient-to-r from-pink-600 to-orange-600 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
-    <img src="/images/step3.png" class="relative rounded-xl shadow-2xl border border-gray-700/50 object-cover w-full" />
+    <img src="./images/step3.png" class="relative rounded-xl shadow-2xl border border-gray-700/50 object-cover w-full" />
   </div>
 </div>
 
@@ -230,7 +230,7 @@ layout: default
   </div>
   <div class="relative group">
     <div class="absolute -inset-1 bg-gradient-to-r from-green-600 to-emerald-600 rounded-xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
-    <img src="/images/step4.png" class="relative rounded-xl shadow-2xl border border-gray-700/50 object-cover w-full" />
+    <img src="./images/step4.png" class="relative rounded-xl shadow-2xl border border-gray-700/50 object-cover w-full" />
   </div>
 </div>
 
